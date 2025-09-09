@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Mi Portafolio</title>
+    <link rel="stylesheet" href="/styles/styles.css">
+    <link rel="stylesheet" href="/styles/contacto.css">
+</head>
+<body>
+    <header class="header">     
+        <nav class="navigation">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1><a href="index.html">Mi Portafolio</a></h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html#inicio">Inicio</a></li>
+                    <li><a href="acerca.html">Acerca de</a></li>
+                    <li><a href="proyectos.html">Proyectos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="galeria.html">Galeria</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contacto" class="contact">
+            <div class="container">
+                <h2 class="section-title">Contacto</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>¿Trabajamos juntos?</h3>
+                        <p>Si tienes un proyecto en mente o quieres colaborar, 
+                        no dudes en contactarme. Respondo en menos de 24 horas.</p>
+                        
+                        <div class="contact-item">
+                            <strong>Email:</strong> tu@email.com
+                        </div>
+                        <div class="contact-item">
+                            <strong>Telefono:</strong> +1 234 567 8900
+                        </div>
+                        <div class="contact-item">
+                            <strong>Ubicacion:</strong> Tu Ciudad, Pais
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="asunto">Asunto</label>
+                            <input type="text" id="asunto" name="asunto" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Mi Portafolio</h3>
+                    <p>Desarrollador web especializado en crear experiencias digitales unicas.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html#inicio">Inicio</a>
+                    <a href="acerca.html">Acerca de</a>
+                    <a href="https://www.instagram.com/byte.nicolas">Instagram</a>
+                    <a href="#facebook">Facebook</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mi Portafolio. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
